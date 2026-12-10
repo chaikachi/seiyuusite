@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>animesearch</title>
+		<link rel="icon" href="favicon.ico" type="image/x-icon">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+</head>
+<div class="grid-container">
+<body>
+	<header>
+		<h1>Сэйю: актёры озвучивания персонажей</h1>
+		<nav class = "menu">
+			<input type="checkbox" name="portraitmenu" id="portraitmenu" class="portraitmenu">
+			<label for="portraitmenu" class="menulines">
+				<span></span>
+				<span></span>
+				<span></span>
+			</label>
+			<ul>
+				<li><a href="index.html">основная информация</a></li>
+				<li><a href="seiyuulist.html">список сэйю</a></li>
+				<li><a href="animesearch.html">поиск аниме</a></li>
+				<li><a href="profile.html">профиль</a></li>
+				<li><button class="button3" id="themeswitch">☀ / ☾</button></li>
+			</ul>
+		</nav>
+	</header>
+<div class="backgroundimage" id="backgroundimage"></div>
+<div class="content" id="content">
+	<div class="profile">
+	<button type="button" class="button3" id="signup">Регистрация</button>
+	<button type="button" class="button3" id="signin">Войти</button>
+	<div class="glassform">
+		<div class="prsquare"></div>
+		<div class="prsquare"></div>
+		<div class="prsquare"></div>
+		<div class="prsquare"></div>
+		<div class="prsquare"></div>
+		<div class="sign_up">
+	<h2>Регистрация на сайте</h2>
+	<form action="#" method="post" class="sign_up_input">
+		<div class="name">
+			<input type="text" id="nickname" name="nickname" placeholder=" " required minlength="2" class="input_placeholder">
+			<label for="nickname" class="profilelabel">Ник</label>
+		</div>
+		<div class="firstname">
+			<input type="text" id="login" name="login" placeholder=" " required minlength="2" class="input_placeholder">
+			<label for="login" class="profilelabel">Логин</label>
+		</div>
+		<div class="email">
+			<input type="email" id="email" name="email" placeholder=" " required class="input_placeholder">
+			<label for="email" class="profilelabel">Почта</label>
+		</div>
+		<div class="number">
+			<input type="tel" id="number" name="number" placeholder=" " pattern="0-000-000-00-00" class="input_placeholder">
+			<label for="number" class="profilelabel">Номер телефона</label>
+		</div>
+		<div class="password">
+			<input type="password" id="password" name="password" placeholder=" " required min="8" max="30" class="input_placeholder">
+			<label for="password" class="profilelabel">Пароль</label>
+		</div>
+		<div class="mf">
+			 Пол:
+			<label><input type="radio" name="select">Ж</label>
+			<label><input type="radio" name="select">М</label>
+		</div>
+		<button type="button" class="button3" id="button">Отправить</button>
+	</form>
+	</div>
+	</div>
+	<h2>Выбор предпочтений</h2>
+	<label for="about">Расскажите о себе:</label><br>
+	<textarea class="textarea_placeholder" name="about" rows="7"cols="35" placeholder="О своих увлечениях..." required minlength="3" maxlength="300"></textarea>
+	<br><button type="submit">Сохранить</button>
+		<form action="#" method="post">
+			<p>
+			<label for="things-select">Любимые сэйю:</label>
+			<select name="things" id="things-select" multiple required size="5">
+				<option value="a">AAAAAAAAAAAAAAAAAAAA</option>
+				<option value="a">B</option>
+				<option value="a">C</option>
+				<option value="a">D</option>
+				<option value="a">E</option>
+				<option value="a">F</option>
+				<option value="a">G</option>
+			</select>
+			</p>
+			<input type="submit">
+		</form>
+	<h2>Квиз (будущий)</h2>
+	<form>
+		<div class="video_card">
+		<video src="https://v.animethemes.moe/OwarinoSeraph-ED1.webm" autoplay muted loop playsinline class="card_video"></video>
+		<div class="video_content">Это видео</div>
+		</div>
+		<fieldset>
+			<legend>Что это за песня?</legend>
+			<label>
+				<input type="radio" name="answer" value="">
+				Вариант А
+			</label>
+			<label>
+				<input type="radio" name="answer" value="">
+				Вариант Б
+			</label>
+			<label>
+				<input type="radio" name="answer" value="">
+				Вариант В
+			</label>
+			<label>
+				<input type="radio" name="answer" value="">
+				Вариант Г
+			</label>
+		</fieldset>
+	</form>
+	</div>
+</div>
+</div>
+<footer>
+<div class="footer">
+	<div class="about">
+	<h3>О сайте</h3>
+	<p>Крутой сайт o сэйю</p>
+	</div>
+	<div class="contacts">
+	<h3>Контакты</h3>
+		<address>
+			<a href="tel:01234567890">+7 (123) 456-78-90</a><br>
+			<a href="mailto:givemeyourmoney@gmail.com">givemeyourmoney@gmail.com</a>
+		</address>
+	</div>
+	<div class="socialmedia">
+		<h3>Соцсети</h3>
+		<div class="buttonsf">
+			<button type="button" class="webbutton"><a href="#"><img src="Files/twitter-svgrepo-com.svg"></a></button>
+			<button type="button" class="webbutton"><a href="#"><img src="Files/vk-svgrepo-com.svg" alt="alt"></a></button>
+			<button type="button" class="webbutton"><a href="#"><img src="Files/telegram-svgrepo-com.svg" alt="alt"></a></button>
+		</div>
+		<p><small>© copyright 2026 chaika. All Rights Reserved</small></p>
+	</div>
+</div>
+</footer>
+<div class="upbutton" id="upbuttondiv">
+<button class="button3" id="upbutton">Наверх</button>
+</div>
+<p id="progress" class="progress">0%</p>
+<script src="script.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>
+

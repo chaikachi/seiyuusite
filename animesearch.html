@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>animesearch</title>
+		<link rel="icon" href="favicon.ico" type="image/x-icon">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+</head>
+<div class="grid-container">
+<body>
+	<header>
+		<h1>Сэйю: актёры озвучивания персонажей</h1>
+		<nav class = "menu">
+			<input type="checkbox" name="portraitmenu" id="portraitmenu" class="portraitmenu">
+			<label for="portraitmenu" class="menulines">
+				<span></span>
+				<span></span>
+				<span></span>
+			</label>
+			<ul>
+				<li><a href="index.html">основная информация</a></li>
+				<li><a href="seiyuulist.html">список сэйю</a></li>
+				<li><a href="animesearch.html">поиск аниме</a></li>
+				<li><a href="profile.html">профиль</a></li>
+				<li><button class="button3" id="themeswitch">☀ / ☾</button></li>
+			</ul>
+		</nav>
+	</header>
+<div class="backgroundimage" id="backgroundimage"></div>
+<div class="content">
+	<input id="animesearchinput" placeholder="Введите название..." class="input_placeholder">
+	<div class="selectcheckbox" id="selectcheckbox">
+		<button type="button" class="button3" id="selectcheckboxbutton">Выбрать сэйю > </button>
+	<div id="seiyuuselect" class="selectcheckboxlist">
+		<label><input type="checkbox" value="Акира Ишида">Акира Ишида</label>
+		<label><input type="checkbox" value="Аой Юки">Аой Юки</label>
+		<label><input type="checkbox" value="Аюму Мурасе">Аюму Мурасе</label>
+		<label><input type="checkbox" value="Гакуто Кадживара">Гакуто Кадживара</label>
+		<label><input type="checkbox" value="Дайки Ямашита">Дайки Ямашита</label>
+		<label><input type="checkbox" value="Джун Фукуяма">Джун Фукуяма</label>
+		<label><input type="checkbox" value="Джунко Минагава">Джунко Минагава</label>
+		<label><input type="checkbox" value="Икуми Хасэгава">Икуми Хасэгава</label>
+		<label><input type="checkbox" value="Йошицугу Мацуока">Йошицугу Мацуока</label>
+		<label><input type="checkbox" value="Кенджи Ноджима">Кенджи Ноджима</label>
+		<label><input type="checkbox" value="Кеншо Оно">Кеншо Оно</label>
+		<label><input type="checkbox" value="Кенъичи Сузумура">Кенъичи Сузумура</label>
+		<label><input type="checkbox" value="Кишо Танияма">Кишо Танияма</label>
+		<label><input type="checkbox" value="Кохэй Амасаки">Кохэй Амасаки</label>
+		<label><input type="checkbox" value="Маая Учида">Маая Учида</label>
+		<label><input type="checkbox" value="Мария Исэ">Мария Исэ</label>
+		<label><input type="checkbox" value="Масуда Тошики">Масуда Тошики</label>
+		<label><input type="checkbox" value="Мегуми Хан">Мегуми Хан</label>
+		<label><input type="checkbox" value="Миюки Саваширо">Миюки Саваширо</label>
+		<label><input type="checkbox" value="Нацуми Фудживара">Нацуми Фудживара</label>
+		<label><input type="checkbox" value="Нобунага Шимазаки">Нобунага Шимазаки</label>
+		<label><input type="checkbox" value="Нобухико Окамото">Нобухико Окамото</label>
+		<label><input type="checkbox" value="Рёта Оосака">Рёта Оосака</label>
+		<label><input type="checkbox" value="Рёхей Кимура">Рёхей Кимура</label>
+		<label><input type="checkbox" value="Риэ Такахаши">Риэ Такахаши</label>
+		<label><input type="checkbox" value="Санаэ Кобаяши">Санаэ Кобаяши</label>
+		<label><input type="checkbox" value="Саори Хаями">Саори Хаями</label>
+		<label><input type="checkbox" value="Сора Токуй">Сора Токуй</label>
+		<label><input type="checkbox" value="Такахиро Сакураи">Такахиро Сакураи</label>
+		<label><input type="checkbox" value="Тецуя Какихара">Тецуя Какихара</label>
+		<label><input type="checkbox" value="Токи Шуничи">Токи Шуничи</label>
+		<label><input type="checkbox" value="Шизука Ито">Шизука Ито</label>
+		<label><input type="checkbox" value="Шинносуке Тачибана">Шинносуке Тачибана</label>
+		<label><input type="checkbox" value="Шинтаро Асанума">Шинтаро Асанума</label>
+		<label><input type="checkbox" value="Шотаро Морикубо">Шотаро Морикубо</label>
+		<label><input type="checkbox" value="Шоя Чиба">Шоя Чиба</label>
+		<label><input type="checkbox" value="Юичи Накамура">Юичи Накамура</label>
+		<label><input type="checkbox" value="Юки Каджи">Юки Каджи</label>
+		<label><input type="checkbox" value="Юрика Кубо">Юрика Кубо</label>
+	</div>
+	</div>
+	<div id="cardscontainer" class="cards"></div>
+</div>
+</div>
+<footer>
+<div class="footer">
+	<div class="about">
+	<h3>О сайте</h3>
+	<p>Крутой сайт o сэйю</p>
+	</div>
+	<div class="contacts">
+	<h3>Контакты</h3>
+		<address>
+			<a href="tel:01234567890">+7 (123) 456-78-90</a><br>
+			<a href="mailto:givemeyourmoney@gmail.com">givemeyourmoney@gmail.com</a>
+		</address>
+	</div>
+	<div class="socialmedia">
+		<h3>Соцсети</h3>
+		<div class="buttonsf">
+			<button type="button" class="webbutton"><a href="#"><img src="Files/twitter-svgrepo-com.svg"></a></button>
+			<button type="button" class="webbutton"><a href="#"><img src="Files/vk-svgrepo-com.svg" alt="alt"></a></button>
+			<button type="button" class="webbutton"><a href="#"><img src="Files/telegram-svgrepo-com.svg" alt="alt"></a></button>
+		</div>
+		<p><small>© copyright 2026 chaika. All Rights Reserved</small></p>
+	</div>
+</div>
+</footer>
+<script src="animesearch.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>
